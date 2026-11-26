@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
+   <children>
+      <TextField fx:id="inputField" layoutX="23.0" layoutY="31.0" prefHeight="25.0" prefWidth="594.0" />
+      <TextArea fx:id="outputArea" layoutX="23.0" layoutY="94.0" prefHeight="352.0" prefWidth="594.0" wrapText="true" />
+   </children>
+</AnchorPane>

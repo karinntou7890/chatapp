@@ -1,0 +1,12 @@
+{
+    // for JavaFX CSS Support
+    "css.lint.vendorPrefix": "ignore",
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.dependency.packagePresentation": "flat",
+    "maven.terminal.favorites": [
+        {
+            "command": "clean package",
+            "debug": false
+        }
+    ],
+}

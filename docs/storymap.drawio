@@ -1,6 +1,6 @@
 <mxfile host="65bd71144e">
     <diagram id="33a7GZrv_DoCZBvgCXqO" name="ページ-1">
-        <mxGraphModel dx="1554" dy="601" grid="1" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+        <mxGraphModel dx="2239" dy="893" grid="1" gridSize="10" guides="0" tooltips="1" connect="0" arrows="0" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
@@ -59,7 +59,7 @@
                     <mxGeometry height="60" width="120" x="900" y="290" as="geometry"/>
                 </mxCell>
                 <mxCell id="P59oz6w84xM7saQhsSvM-3" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="ウォーキングスケルトン&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-                    <mxGeometry height="80" width="120" x="-270" y="170" as="geometry"/>
+                    <mxGeometry height="80" width="180" x="-330" y="170" as="geometry"/>
                 </mxCell>
                 <mxCell id="P59oz6w84xM7saQhsSvM-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="返事が返ってくる" vertex="1">
                     <mxGeometry height="60" width="120" x="1160" y="180" as="geometry"/>
@@ -71,7 +71,19 @@
                     </mxGeometry>
                 </mxCell>
                 <mxCell id="Bm7_ST3fjD5ib-HeRDBD-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="□&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;授業のプロジェクトアプリをこのプロジェクトにコピーして動作確認をする&lt;/span&gt;" vertex="1">
-                    <mxGeometry height="40" width="100" x="-120" y="190" as="geometry"/>
+                    <mxGeometry height="90" width="100" x="-120" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="eDx11sqpZANaOHkGXUbQ-1" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="リマインド対応（V&lt;span style=&quot;color: rgb(63, 63, 63); text-decoration-line: inherit; background-color: transparent;&quot;&gt;1.0）&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="80" width="180" x="-330" y="420" as="geometry"/>
+                </mxCell>
+                <mxCell id="eDx11sqpZANaOHkGXUbQ-2" edge="1" parent="1" style="endArrow=none;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="1529.6619536911232" y="400" as="sourcePoint"/>
+                        <mxPoint x="5.797101449275363" y="400" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="eDx11sqpZANaOHkGXUbQ-5" parent="1" style="shape=step;perimeter=stepPerimeter;whiteSpace=wrap;html=1;shapeInside=1;fixedSize=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="専用アプリの追加（V2.0）" vertex="1">
+                    <mxGeometry height="80" width="180" x="-330" y="710" as="geometry"/>
                 </mxCell>
             </root>
         </mxGraphModel>
