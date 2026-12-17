@@ -1,0 +1,33 @@
+.root {
+    -fx-background-color: linear-gradient(to bottom right, #f4f7fb, #e8f0f8);
+    -fx-font-family: "Meiryo", "Yu Gothic UI", sans-serif;
+}
+
+.root.theme-calm {
+    -fx-background-color: linear-gradient(to bottom right, #eef6f5, #dceee9);
+}
+
+.root.theme-future {
+    -fx-background-color: linear-gradient(to bottom right, #eef2fb, #dce3f7);
+}
+
+.root.theme-social {
+    -fx-background-color: linear-gradient(to bottom right, #fdf3ec, #fae0cf);
+}
+
+#outputArea {
+    -fx-control-inner-background: #ffffff;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 10;
+    -fx-border-color: #d0dceb;
+    -fx-border-radius: 10;
+    -fx-font-size: 14px;
+}
+
+#inputField {
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 8;
+    -fx-border-color: #b8cde3;
+    -fx-border-radius: 8;
+    -fx-font-size: 14px;
+}

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="TOP_LEFT" spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.SessionModeController">
+    <padding>
+        <Insets bottom="22.0" left="36.0" right="36.0" top="22.0" />
+    </padding>
+
+    <Label fx:id="headerLabel" style="-fx-font-size: 24px; -fx-font-weight: bold; -fx-text-fill: #0f172a;" text="相談スタイルの選択" />
+    <Label fx:id="profileSummaryLabel" style="-fx-font-size: 14px; -fx-text-fill: #334155;" text="" wrapText="true" />
+
+    <Separator />
+
+    <Label style="-fx-font-size: 16px; -fx-font-weight: bold; -fx-text-fill: #0f172a;" text="まず相談スタイルを選んでください" />
+
+    <fx:define>
+        <ToggleGroup fx:id="modeToggleGroup" />
+    </fx:define>
+
+    <VBox spacing="10.0" style="-fx-padding: 4 0 4 8;">
+        <RadioButton fx:id="oneOnOneRadio" style="-fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #0f172a;" text="1v1 個人相談" toggleGroup="$modeToggleGroup" />
+        <RadioButton fx:id="groupRadio" style="-fx-font-size: 17px; -fx-font-weight: bold; -fx-text-fill: #0f172a;" text="グループ相談" toggleGroup="$modeToggleGroup" />
+    </VBox>
+
+    <!-- 1v1 個人相談を選んだときだけ表示 -->
+    <VBox fx:id="oneOnOneBox" managed="false" spacing="10.0" style="-fx-background-color: #f8fafc; -fx-padding: 14; -fx-background-radius: 10; -fx-border-color: #cbd5e1; -fx-border-radius: 10;" visible="false">
+        <Label style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #1e293b;" text="1v1 個人相談の相手を選択" />
+        <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <ComboBox fx:id="soloAdvisorComboBox" prefWidth="280.0" style="-fx-font-size: 14px;" />
+            <Button onAction="#onAddAnimeCharacter" style="-fx-font-size: 13px;" text="＋ アニメキャラ追加" />
+        </HBox>
+    </VBox>
+
+    <!-- グループ相談を選んだときだけ表示 -->
+    <VBox fx:id="groupBox" managed="false" spacing="10.0" style="-fx-background-color: #f8fafc; -fx-padding: 14; -fx-background-radius: 10; -fx-border-color: #cbd5e1; -fx-border-radius: 10;" visible="false">
+        <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <Label style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-text-fill: #1e293b;" text="グループ相談のメンバー（2人以上）" HBox.hgrow="ALWAYS" />
+            <Button onAction="#onAddAnimeCharacter" style="-fx-font-size: 13px;" text="＋ アニメキャラを追加" />
+        </HBox>
+
+        <HBox spacing="14.0">
+            <CheckBox fx:id="memberSoraCheck" style="-fx-font-size: 14px;" text="ソラ（共感）" />
+            <CheckBox fx:id="memberRenCheck" style="-fx-font-size: 14px;" text="レン（整理）" />
+            <CheckBox fx:id="memberHikariCheck" style="-fx-font-size: 14px;" text="ヒカリ（応援）" />
+        </HBox>
+        <HBox spacing="14.0">
+            <CheckBox fx:id="memberShizukuCheck" style="-fx-font-size: 14px;" text="シズク（内省）" />
+            <CheckBox fx:id="memberKokomoCheck" style="-fx-font-size: 14px;" text="ココモ（総合）" />
+        </HBox>
+
+        <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #334155;" text="追加したアニメキャラ（複数追加OK・選択したキャラが参加）：" />
+        <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <ListView fx:id="animeListView" prefHeight="86.0" style="-fx-font-size: 13px;" HBox.hgrow="ALWAYS" />
+            <VBox spacing="8.0">
+                <Button onAction="#onToggleAnimeCheck" style="-fx-font-size: 13px;" text="参加切替" />
+                <Button onAction="#onRemoveAnimeCharacter" style="-fx-font-size: 13px; -fx-text-fill: #b91c1c;" text="削除" />
+            </VBox>
+        </HBox>
+    </VBox>
+
+    <Label fx:id="validationLabel" style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #b91c1c;" text="" wrapText="true" />
+
+    <Region VBox.vgrow="ALWAYS" />
+
+    <HBox alignment="CENTER_LEFT" spacing="12.0">
+        <Button onAction="#onBackToMain" style="-fx-font-size: 14px; -fx-padding: 8 14;" text="← ログアウト" />
+        <Region HBox.hgrow="ALWAYS" />
+        <Button fx:id="enterChatButton" disable="true" onAction="#onEnterChat" style="-fx-font-size: 15px; -fx-font-weight: bold; -fx-padding: 8 18;" text="この設定で相談を始める →" />
+    </HBox>
+</VBox>

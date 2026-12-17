@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox spacing="12.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.ChatController">
+    <padding>
+        <Insets bottom="20.0" left="24.0" right="24.0" top="20.0" />
+    </padding>
+
+    <HBox alignment="CENTER_LEFT" spacing="8.0">
+        <Label fx:id="headerLabel" style="-fx-font-size: 14px; -fx-font-weight: bold;" text="相談相手：" HBox.hgrow="ALWAYS" />
+        <Label text="相手:" />
+        <ComboBox fx:id="advisorComboBox" prefWidth="155.0" />
+        <Button onAction="#onEditCustomAdvisor" text="キャラ設定" />
+        <Button onAction="#onOpenHistory" text="履歴" />
+        <Label text="背景:" />
+        <ComboBox fx:id="themeComboBox" prefWidth="125.0" />
+        <Button onAction="#onLogout" text="ログアウト" />
+    </HBox>
+
+    <TextArea fx:id="outputArea" editable="false" prefHeight="340.0" wrapText="true" VBox.vgrow="ALWAYS" />
+
+    <HBox spacing="10.0">
+        <TextField fx:id="inputField" promptText="相談したいことを入力してEnter、または送信..." HBox.hgrow="ALWAYS" />
+        <Button fx:id="sendButton" onAction="#onSendMessage" text="送信" />
+    </HBox>
+</VBox>

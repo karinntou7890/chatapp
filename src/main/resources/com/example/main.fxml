@@ -1,12 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import javafx.scene.control.TextArea?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
 <?import javafx.scene.control.TextField?>
-<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
 
-<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
-   <children>
-      <TextField fx:id="inputField" layoutX="23.0" layoutY="31.0" prefHeight="25.0" prefWidth="594.0" />
-      <TextArea fx:id="outputArea" layoutX="23.0" layoutY="94.0" prefHeight="352.0" prefWidth="594.0" wrapText="true" />
-   </children>
-</AnchorPane>
+<VBox alignment="CENTER" spacing="14.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.MainController">
+    <padding>
+        <Insets bottom="30.0" left="40.0" right="40.0" top="30.0" />
+    </padding>
+
+    <Label style="-fx-font-size: 24px; -fx-font-weight: bold;" text="ココモ - アカウント" />
+
+    <Label text="既存のアカウントでログイン・管理" />
+    <HBox alignment="CENTER" spacing="10.0">
+        <ComboBox fx:id="savedAccountComboBox" prefWidth="200.0" promptText="保存済みアカウント" />
+        <Button fx:id="loginButton" onAction="#onLoginSavedAccount" text="ログイン" />
+        <Button fx:id="deleteButton" onAction="#onDeleteAccount" style="-fx-text-fill: #b02a1e;" text="完全削除" />
+    </HBox>
+
+    <Separator maxWidth="360.0" />
+
+    <Label text="または新しいニックネームで登録・診断" />
+    <TextField fx:id="nicknameField" maxWidth="280.0" promptText="ニックネームを入力" />
+    <Button fx:id="startDiagnosisButton" onAction="#onStartDiagnosis" text="性格診断を始める" />
+
+    <Label fx:id="statusLabel" style="-fx-font-size: 12px; -fx-text-fill: #2c3e50;" text="" wrapText="true" />
+</VBox>
